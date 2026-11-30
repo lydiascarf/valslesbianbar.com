@@ -388,5 +388,17 @@
     "path": "content/events/repeating_generated/2026-12-20_crafty_sundays_at_vals.yaml",
     "type": "repeating"
   }
+,
+  {
+    "name": "2026-12-24_karaoke_at_vals.yaml",
+    "path": "content/events/repeating_generated/2026-12-24_karaoke_at_vals.yaml",
+    "type": "repeating"
+  }
+,
+  {
+    "name": "2026-12-27_crafty_sundays_at_vals.yaml",
+    "path": "content/events/repeating_generated/2026-12-27_crafty_sundays_at_vals.yaml",
+    "type": "repeating"
+  }
 
 ]
